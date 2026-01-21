@@ -66,6 +66,7 @@ public class Application {
                     Runnable runnable = null;
                     switch(rn) {
                         case "RunCustomerDemo": runnable = new RunCustomerDemo(); break;
+                        case "RunDatamodelDemo": runnable = new RunDatamodelDemo(); break;
                     }
                     if(runnable != null) {
                         context.log().info(String.format("executing: '%s.class'", runnable.getClass().getSimpleName()));
