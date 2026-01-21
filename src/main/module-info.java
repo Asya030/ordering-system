@@ -23,6 +23,7 @@ module Ordering_System {
      * at compile and at runtime (use {@code open} for compile-time access only).
      */
     exports application;
+    exports datamodel;
 
     /* {@code opens} makes a package accessible to tools such as the JUnit test
      * runner and the Javadoc compiler.
@@ -33,5 +34,8 @@ module Ordering_System {
      * External module required by this module (JUnit-5 module for JUnit testing).
      */
     requires org.junit.jupiter.api;
-    requires transitive org.apache.logging.log4j;
+    requires org.apache.logging.log4j;
+    requires com.fasterxml.jackson.core;
+    requires com.fasterxml.jackson.databind;
+    requires lombok;
 }
