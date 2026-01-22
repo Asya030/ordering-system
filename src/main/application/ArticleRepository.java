@@ -1,5 +1,6 @@
 package application;
 
+import datamodel.Article;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Collection;
@@ -18,8 +19,8 @@ public class ArticleRepository {
      * Add an article
      */
     public void addArticle(Article article) {
-        if (article != null && article.getId() != null) {
-            articles.put(article.getId(), article);
+        if (article != null && article.id() != null) {
+            articles.put(article.id(), article);
         }
     }
 
