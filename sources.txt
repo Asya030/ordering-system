@@ -1,6 +1,11 @@
 src/main/application/Application.java
+src/main/application/ApplicationContext.java
 src/main/application/package-info.java
+src/main/application/Runnable.java
+src/main/datamodel/Article.java
 src/main/datamodel/Calculator.java
 src/main/datamodel/Currency.java
+src/main/datamodel/Customer.java
+src/main/datamodel/Order.java
 src/main/runnables/RunDatamodelDemo.java
 src/main/runnables/TableFormatter.java
