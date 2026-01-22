@@ -1,11 +1,4 @@
 src/main/application/Application.java
-src/main/application/Article.java
-src/main/application/ArticleRepository.java
-src/main/application/Customer.java
-src/main/application/CustomerRepository.java
-src/main/application/Order.java
-src/main/application/OrderItem.java
-src/main/application/OrderRepository.java
 src/main/application/package-info.java
 src/main/datamodel/Calculator.java
 src/main/datamodel/Currency.java
